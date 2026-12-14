@@ -1,0 +1,58 @@
+schema_version: 1
+
+description: >
+  Defines the permitted combinations of event participant relationship
+  directions that can be connected when constructing the entity graph.
+
+connection_rules:
+  - combination: entity_to_entity_to_entity_to_entity
+
+    source_direction: entity_to_entity
+    target_direction: entity_to_entity
+
+    allowed: true
+
+    derived_type_template: "{source_relationship}_{target_relationship}"
+
+
+  - combination: entity_to_event_to_event_to_entity
+
+    source_direction: entity_to_event
+    target_direction: event_to_entity
+
+    allowed: true
+
+    derived_type_template: "{source_relationship}_{target_relationship}"
+
+    graph_direction:
+      source: entity_to_event
+      target: event_to_entity
+
+
+  - combination: entity_to_entity_to_event_to_entity
+
+    source_direction: entity_to_entity
+    target_direction: event_to_entity
+
+    allowed: true
+
+    derived_type_template: "{source_relationship}_{target_relationship}"
+
+
+  - combination: entity_to_event_to_entity_to_entity
+
+    source_direction: entity_to_event
+    target_direction: entity_to_entity
+
+    allowed: true
+
+    derived_type_template: "{source_relationship}_{target_relationship}"
+
+  - combination: entity_to_event_to_entity_to_event
+
+    source_direction: entity_to_event
+    target_direction: entity_to_event
+
+    allowed: true
+
+    derived_type_template: "{source_relationship}_{target_relationship}"

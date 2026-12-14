@@ -1,0 +1,37 @@
+entity_types:
+  organizations:
+    - company
+    - subsidiary
+    - financial_institution
+    - government_agency
+    - regulatory_body
+    - central_bank
+    - stock_exchange
+    - brokerage_firm
+    - credit_rating_agency
+    - investment_fund
+
+  people:
+    - person
+    - executive
+    - analyst
+    - government_official
+
+  market_entities:
+    - stock
+    - stock_ticker
+    - market_index
+    - financial_instrument
+    - derivative
+    - bond
+    - commodity
+    - currency
+    - cryptocurrency
+
+  economic_and_financial_concepts:
+    - economic_indicator
+    - industry_sector
+
+  geographical_entities:
+    - country
+    - geographic_location

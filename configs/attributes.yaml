@@ -1,0 +1,28 @@
+
+attributes:
+  financial_values:
+    - monetary_amount
+    - percentage
+    - interest_rate
+    - price_target
+    - financial_metric_value
+
+  financial_assessments:
+    - credit_rating
+    - financial_recommendation
+
+  temporal:
+    - calendar_date
+    - financial_reporting_period
+    - time_duration
+
+  market_data:
+    - stock_price
+    - trading_volume
+    - market_capitalization
+    - revenue
+    - net_profit
+    - earnings_per_share
+    - dividend
+    - volatility
+    - price_change

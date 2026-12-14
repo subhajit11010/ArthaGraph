@@ -1,0 +1,176 @@
+event_types:
+  earnings_and_financial_performance:
+    - earnings_announcement
+    - earnings_beat
+    - earnings_miss
+    - revenue_growth
+    - revenue_decline
+    - profit_growth
+    - profit_decline
+    - loss_reported
+    - financial_guidance_raised
+    - financial_guidance_lowered
+    - financial_guidance_withdrawn
+    - dividend_announcement
+    - dividend_increase
+    - dividend_decrease
+    - dividend_cancellation
+
+  analyst_and_brokerage_actions:
+    - analyst_upgrade
+    - analyst_downgrade
+    - price_target_raised
+    - price_target_lowered
+    - price_target_initiated
+    - buy_recommendation
+    - sell_recommendation
+    - hold_recommendation
+    - analyst_coverage_initiated
+    - analyst_coverage_suspended
+
+  mergers_acquisitions_and_corporate_actions:
+    - merger_announcement
+    - acquisition_announcement
+    - acquisition_completed
+    - acquisition_cancelled
+    - divestiture
+    - joint_venture
+    - strategic_partnership
+    - share_buyback
+    - stock_split
+    - reverse_stock_split
+    - bonus_share_announcement
+    - rights_issue
+    - follow_on_public_offering
+    - initial_public_offering
+    - stake_acquisition
+    - stake_sale
+    - delisting_announcement
+    - listing_announcement
+    - corporate_restructuring
+
+  management_and_governance:
+    - ceo_appointment
+    - ceo_resignation
+    - executive_appointment
+    - executive_resignation
+    - board_member_appointment
+    - board_member_resignation
+    - management_change
+    - corporate_governance_issue
+    - insider_buying
+    - insider_selling
+    - promoter_stake_increase
+    - promoter_stake_decrease
+
+  regulatory_and_legal:
+    - regulatory_approval
+    - regulatory_rejection
+    - regulatory_investigation
+    - regulatory_penalty
+    - regulatory_policy_change
+    - lawsuit_filed
+    - legal_dispute
+    - court_ruling
+    - settlement_announcement
+    - trading_suspension
+    - trading_restriction
+    - compliance_violation
+    - license_granted
+    - license_revoked
+
+  financing_and_capital:
+    - debt_issuance
+    - debt_repayment
+    - loan_raised
+    - loan_default
+    - debt_restructuring
+    - credit_rating_upgrade
+    - credit_rating_downgrade
+    - fundraising_announcement
+    - capital_expenditure_announcement
+    - liquidity_crisis
+    - bankruptcy_filing
+    - insolvency_proceeding
+
+  business_and_operations:
+    - product_launch
+    - product_recall
+    - new_contract
+    - contract_cancellation
+    - major_order_received
+    - order_cancellation
+    - new_facility_announcement
+    - facility_expansion
+    - production_increase
+    - production_cut
+    - plant_shutdown
+    - business_expansion
+    - business_closure
+    - supply_disruption
+    - operational_disruption
+    - cybersecurity_incident
+    - data_breach
+
+  macroeconomic_and_monetary_policy:
+    - interest_rate_hike
+    - interest_rate_cut
+    - interest_rate_unchanged
+    - inflation_increase
+    - inflation_decrease
+    - gdp_growth
+    - gdp_contraction
+    - unemployment_increase
+    - unemployment_decrease
+    - central_bank_policy_announcement
+    - fiscal_policy_announcement
+    - tax_policy_change
+    - government_budget_announcement
+    - trade_policy_change
+    - tariff_imposition
+    - tariff_removal
+    - currency_devaluation
+    - currency_appreciation
+    - foreign_exchange_intervention
+
+  commodities_and_global_markets:
+    - commodity_price_surge
+    - commodity_price_decline
+    - commodity_supply_disruption
+    - commodity_production_change
+    - oil_production_cut
+    - oil_production_increase
+    - geopolitical_conflict
+    - military_escalation
+    - economic_sanctions
+    - trade_disruption
+
+  market_movements_and_trading:
+    - stock_price_surge
+    - stock_price_decline
+    - market_rally
+    - market_selloff
+    - market_volatility_spike
+    - trading_volume_surge
+    - short_selling_activity
+    - short_squeeze
+    - block_deal
+    - bulk_deal
+    - institutional_buying
+    - institutional_selling
+    - foreign_investor_inflow
+    - foreign_investor_outflow
+
+  credit_banking_and_financial_stability:
+    - bank_liquidity_issue
+    - bank_run
+    - bank_rescue
+    - deposit_growth
+    - deposit_decline
+    - non_performing_asset_increase
+    - non_performing_asset_decline
+    - insurance_claim_surge
+    - financial_contagion
+
+  other:
+    - other

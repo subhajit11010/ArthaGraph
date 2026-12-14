@@ -1,0 +1,25 @@
+2026/12/08-14:05:33.254 3e3c Reusing MANIFEST C:\Users\Subhajit Chakraborty\Desktop\PROJECTS\ArthaGraph\browser_profile\Default\IndexedDB\https_chat.deepseek.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/08-14:05:33.255 3e3c Recovering log #765
+2026/12/08-14:05:33.256 3e3c Reusing old log C:\Users\Subhajit Chakraborty\Desktop\PROJECTS\ArthaGraph\browser_profile\Default\IndexedDB\https_chat.deepseek.com_0.indexeddb.leveldb/000765.log 
+2026/12/08-14:05:33.257 3e3c Delete type=2 #764
+2026/12/08-14:05:33.266 6bec Level-0 table #770: started
+2026/12/08-14:05:33.286 6bec Level-0 table #770: 1461 bytes OK
+2026/12/08-14:05:33.289 6bec Delete type=0 #765
+2026/12/08-14:05:33.290 3e3c Manual compaction at level-0 from ' \x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x01\x01\x00\x00\x00' @ 0 : 0; will stop at ' \x00\x01\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 24592 : 0
+2026/12/08-14:05:33.290 3e3c Compacting 1@0 + 1@1 files
+2026/12/08-14:05:33.314 3e3c Generated table #771@0: 70 keys, 1382 bytes
+2026/12/08-14:05:33.314 3e3c Compacted 1@0 + 1@1 files => 1382 bytes
+2026/12/08-14:05:33.315 3e3c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/08-14:05:33.316 3e3c Delete type=2 #770
+2026/12/08-14:05:33.317 3e3c Manual compaction at level-0 from ' \x00\x01\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 24592 : 0 .. ' \x01\x01\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/08-14:05:34.284 4174 Level-0 table #773: started
+2026/12/08-14:05:34.314 4174 Level-0 table #773: 2944 bytes OK
+2026/12/08-14:05:34.316 4174 Delete type=2 #767
+2026/12/08-14:05:34.316 4174 Delete type=0 #769
+2026/12/08-14:05:34.318 4174 Manual compaction at level-0 from ' \x05\x01\x00\x00\x00' @ 72057594037927935 : 1 .. ' \x06\x01\x00\x00\x00' @ 0 : 0; will stop at ' \x05\x01\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 24744 : 1
+2026/12/08-14:05:34.318 4174 Compacting 1@0 + 1@1 files
+2026/12/08-14:05:34.340 4174 Generated table #774@0: 106 keys, 1953 bytes
+2026/12/08-14:05:34.340 4174 Compacted 1@0 + 1@1 files => 1953 bytes
+2026/12/08-14:05:34.341 4174 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/08-14:05:34.343 4174 Delete type=2 #773
+2026/12/08-14:05:34.344 3e3c Manual compaction at level-0 from ' \x05\x01\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 24744 : 1 .. ' \x06\x01\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,106 @@
+schema_version: 1
+
+relationship_types:
+  # Entity-to-Event (Active actors initiating or disclosing the event)
+  - type: reported
+    direction: entity_to_event
+    description: The entity officially reported or disclosed the event.
+
+  - type: announced
+    direction: entity_to_event
+    description: The entity formally announced the event.
+
+  - type: issued
+    direction: entity_to_event
+    description: The entity issued a recommendation, statement, order, rating, report, or formal communication.
+
+  - type: initiated
+    direction: entity_to_event
+    description: The entity initiated the event or action.
+
+  - type: proposed
+    direction: entity_to_event
+    description: The entity proposed the action or event.
+
+  - type: completed
+    direction: entity_to_event
+    description: The entity completed the action represented by the event.
+
+  # Event-to-Entity (Passive recipients, affected parties, or approvers)
+  - type: affected
+    direction: event_to_entity
+    description: The event directly affected the entity.
+
+  - type: involved
+    direction: event_to_entity
+    description: The entity was explicitly involved in the event, without a more specific relationship.
+
+  - type: targeted
+    direction: event_to_entity
+    description: The event specifically targeted the entity (e.g., acquisition target, investigation target, rated company). Never output "target".
+
+  - type: approved_by
+    direction: event_to_entity
+    description: The event or transaction received approval from the entity.
+
+  - type: requires_approval_from
+    direction: event_to_entity
+    description: The event or transaction requires approval from the entity.
+
+  # Entity-to-Entity (Direct relationships between two entities)
+  - type: acquired
+    direction: entity_to_entity
+    description: The source entity acquired the target entity.
+
+  - type: acquired_stake_in
+    direction: entity_to_entity
+    description: The source entity acquired an ownership stake in the target.
+
+  - type: merged_with
+    direction: entity_to_entity
+    description: Two entities merged.
+
+  - type: partnered_with
+    direction: entity_to_entity
+    description: Two entities entered into a partnership or collaboration.
+
+  - type: invested_in
+    direction: entity_to_entity
+    description: The source entity invested in the target entity.
+
+  - type: regulates
+    direction: entity_to_entity
+    description: The source entity regulates the target entity.
+
+  - type: subsidiary_of
+    direction: entity_to_entity
+    description: The source entity is a subsidiary of the target entity.
+
+  - type: competes_with
+    direction: entity_to_entity
+    description: The entities are explicitly identified as competitors.
+
+  - type: supplies_to
+    direction: entity_to_entity
+    description: The source entity supplies products or services to the target.
+
+  - type: customer_of
+    direction: entity_to_entity
+    description: The source entity is a customer of the target.
+
+  - type: downgraded
+    direction: entity_to_entity
+    description: The source institution downgraded the rating of the target.
+
+  - type: upgraded
+    direction: entity_to_entity
+    description: The source institution upgraded the rating of the target.
+
+  - type: recommended
+    direction: entity_to_entity
+    description: The source entity explicitly recommended the target.
+
+  # Fallback
+  - type: unclassified
+    direction: fallback
+    description: Use ONLY when an explicitly stated relationship cannot be represented by any label above.
