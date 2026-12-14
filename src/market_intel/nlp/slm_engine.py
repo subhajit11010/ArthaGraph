@@ -13,7 +13,7 @@ from src.market_intel.nlp.schema import RawEntitySchema, RawEventSchema
 #   export COLAB_URL="https://xxxx.ngrok-free.app"   (changes every time the Colab cell restarts)
 #   export COLAB_API_SECRET="..."
 COLAB_URL = os.environ.get("COLAB_URL")
-API_SECRET = os.environ.get("COLAB_API_SECRET", "subha001")
+API_SECRET = os.environ.get("COLAB_API_SECRET")
 
 
 class ExtractionResult(BaseModel):
